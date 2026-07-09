@@ -13,6 +13,6 @@ function onInit() {
 }
 
 function addZ() {
-    document.querySelector('h1').innerText = 'סתם!'
+    document.querySelector('h1').innerText = '!סתם'
     document.querySelector('img').classList.toggle('hide')
 }
