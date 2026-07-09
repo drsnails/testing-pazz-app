@@ -89,7 +89,8 @@ h1 {
 
 .img {
     width: 80vw;
-    min-width: 400px;
+    min-width: 300px;
+    max-width: 600px;
     margin: auto;
     &.hide {
         visibility: hidden;
