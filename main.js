@@ -2,9 +2,17 @@
 
 let msg = 'Hello Paz!'
 
+function onInit() {
+    const btn = document.querySelector('button')
+    let count = 0
+    setInterval(() => {
+        btn.innerText = 'Add Z' + '.'.repeat(count) + '?'
+        count = (count + 1) % 6
+    }, 300)
+
+}
 
 function addZ() {
-    msg = msg.slice(0, -1)
-    msg += 'z!'
-    document.querySelector('h1').innerText = msg
+    document.querySelector('h1').innerText = 'סתם!'
+    document.querySelector('img').classList.toggle('hide')
 }

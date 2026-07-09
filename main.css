@@ -65,3 +65,29 @@ main {
 p button {
     font-size: 24px;
 }
+
+h1 {
+    font-size: 7vw;
+    color: tomato;
+}
+
+
+.btn-container {
+    display: grid;
+    justify-content: center;
+    button {
+        border: white solid 3px;
+        background: none;
+        color: white ;
+        padding: 10px;
+        border-radius: 7px;
+        cursor: pointer;
+    }
+
+}
+
+.img {
+    &.hide {
+        visibility: hidden;
+    }
+}
