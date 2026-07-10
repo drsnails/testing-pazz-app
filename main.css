@@ -76,10 +76,11 @@ h1 {
 .btn-container {
     display: grid;
     justify-content: center;
+
     button {
         border: white solid 3px;
         background: none;
-        color: white ;
+        color: white;
         padding: 10px;
         border-radius: 7px;
         cursor: pointer;
@@ -87,12 +88,29 @@ h1 {
 
 }
 
+
+.img-container {
+    display: flex;
+    justify-content: space-between;
+}
+
 .img {
-    width: 80vw;
-    min-width: 300px;
-    max-width: 600px;
-    margin: auto;
-    &.hide {
-        visibility: hidden;
+
+    &:nth-child(1) {
+        width: 70%;
     }
+
+    &:nth-child(2) {
+        width: 30%;
+    }
+
+    min-width: 100px;
+    max-width: 400px;
+    margin: auto;
+
+
+}
+
+.hide {
+    visibility: hidden;
 }
